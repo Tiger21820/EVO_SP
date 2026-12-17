@@ -1,5 +1,5 @@
 # Eversoul Offline
-g
+
 **English** | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
 Eversoul Offline runs the Eversoul game and its server together in one Android app (evo_s). This repository holds its public guide page.
